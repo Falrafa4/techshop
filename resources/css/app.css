@@ -1,0 +1,142 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --color-primary: #2563EB;
+    --color-secondary: #1F2933;
+    --color-hover: #3B82F6;
+
+    --font-sans: 'Poppins', sans-serif;
+}
+
+html {
+  /* For Internet Explorer and Edge */
+  -ms-overflow-style: none;
+  /* For Firefox */
+  scrollbar-width: none;
+  /* Ensure content is still scrollable, though the bar is hidden */
+  overflow: auto; 
+}
+
+/* For Chrome, Safari, Opera, and other WebKit browsers */
+html::-webkit-scrollbar {
+  display: none;
+}
+
+a, button, input, select, textarea {
+    @apply transition-colors duration-200;
+}
+
+h1 {
+    @apply text-4xl font-semibold;
+}
+
+h2 {
+    @apply text-3xl font-semibold;
+}
+
+h3 {
+    @apply text-2xl font-semibold;
+}
+
+body {
+    @apply text-secondary font-sans;
+}
+
+.sidebar div,
+.sidebar a,
+.navbar a {
+    @apply text-white;
+}
+
+/* Table Style */
+table {
+    @apply w-full border-collapse rounded-lg overflow-hidden shadow-md;
+}
+
+th {
+    @apply p-4 bg-slate-700 text-white text-left;
+}
+
+td {
+    @apply p-4;
+}
+
+table, th, td {
+    @apply border border-slate-300 cursor-default;
+}
+
+tr:nth-child(even) {
+    @apply bg-gray-100;
+}
+
+tbody tr:hover {
+    @apply bg-gray-200;
+}
+/* Table Style End */
+
+/* Buttons */
+.btn {
+    @apply flex items-center w-fit gap-2 py-2 px-4 rounded cursor-pointer;
+}
+
+.btn-primary {
+    @apply bg-primary text-white hover:bg-hover;
+}
+
+.btn-primary-outline {
+    @apply bg-white text-primary border border-primary hover:bg-primary hover:text-white;
+}
+
+.btn-secondary {
+    @apply bg-secondary text-white hover:bg-hover;
+}
+
+.btn-view {
+    @apply font-medium bg-slate-700 text-white hover:bg-slate-800 p-2 justify-center;
+}
+
+.btn-edit {
+    @apply font-medium bg-blue-700 text-white hover:bg-blue-800 p-2 justify-center;
+}
+
+.btn-delete {
+    @apply font-medium bg-red-700 text-white hover:bg-red-800 p-2 justify-center;
+}
+
+.btn-group {
+    @apply flex mt-8;
+}
+/* Buttons End */
+
+/* Input Components */
+.label-input {
+    @apply block text-secondary font-bold mb-2;
+}
+
+.input-box {
+    @apply w-full border border-gray-300 px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary;
+}
+/* Input Components End */
+
+/* Alert Messages */
+.alert {
+    @apply p-4 rounded;
+}
+
+.alert-success {
+    @apply bg-green-100 text-green-800;
+}
+
+.alert-danger {
+    @apply bg-red-100 text-red-800;
+}
+
+.error-message {
+    @apply bg-red-100 text-red-800 text-sm mt-1 border border-red-300 p-2 rounded;
+}
+/* Alert Messages End */
